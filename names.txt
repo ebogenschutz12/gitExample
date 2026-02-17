@@ -1,1 +1,2 @@
+role,netID,LastName,FirstName
 boss,ebogenschutz,Bogenschutz,Erin
